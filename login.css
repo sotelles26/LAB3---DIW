@@ -1,0 +1,1131 @@
+/*TOPO DA PÁGINA*/
+*{
+    box-sizing: border-box;
+    font-family: 'Nunito', sans-serif;
+}
+.topo {
+    width: 100%;      
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background-color: var(--bg-form);
+    border-bottom: 1px solid var(--border-color);
+}
+.menu{
+    display: flex;
+    justify-content: center;
+}
+nav{
+    max-width: 1440px;
+    width: 100%;
+    /*gap: 20px;*/
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 40px;
+}
+body{
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--bg-body);
+    color: var(--text-color);
+    transition: background-color 0.3s, color 0.3s;
+}
+.logo h2 {
+    font-size: 22px;
+    font-weight: 800;
+    margin: 0;
+    color: var(--primary-blue);
+    letter-spacing: 0.5px;
+}
+/*HEADER*/
+.ul{
+    display: flex;
+    align-items: center;
+    list-style-type: none;
+    margin: 0 auto;
+    padding: 0;
+    gap: 12px;
+}
+.ul li a 
+{
+    color: var(--text-muted);
+    font-size: 15px;
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    transition: background-color 0.3s;
+    border-radius: 8px;
+    padding: 8px 16px;
+    position: relative;
+}
+.ul li a:hover{
+    color: white;
+    background-color: var(--primary-blue);   
+}
+.ul li a.ativa {
+    color: var(--primary-blue);
+    background-color: var(--input-bg); 
+}
+.ul li a.ativa:hover {
+    color: #ffffff;
+    background-color: var(--primary-blue);
+}
+.perfil {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.texto-usuario {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+.texto-usuario h3{
+    color: var(--text-color);
+    font-size: 14px;
+    font-weight: 500;
+    margin: 0;
+}
+.texto-usuario h4{
+    color: var(--text-muted);
+    font-size: 11px;
+    font-weight: 510;
+}
+.login{
+    max-width: 700px;
+    width: 90%;
+    margin: 40px auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.login-header {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.login-header p {
+    margin: 4px 0;
+    color: var(--text-muted);
+    font-size: 15px;
+}
+
+.login-header .titulo {
+    font-weight: 700;
+    color: var(--text-color);
+    font-size: 17px;
+}
+/*CSS PADRÃO*/
+:root {
+    --bg-body: #f8fafc;
+    --bg-form: #ffffff;
+    --text-color: #0f172a;
+    --text-muted: #64748b;
+    --border-color: #e2e8f0;
+    --primary-blue: #0466c8;
+    --primary-blue-hover: #023e7d;
+    --input-bg: #f1f5f9;
+}
+[data-theme="dark"] {
+    --bg-body: #0f172a;
+    --bg-form: #1e293b;
+    --text-color: #ffffff;
+    --text-muted: #94a3b8;
+    --border-color: #334155;
+    --input-bg: #0f172a;
+}
+[data-theme="dark"] input,
+[data-theme="dark"] select,
+[data-theme="dark"] textarea {
+    background-color: var(--input-bg) !important;
+    color: var(--text-color) !important;
+    border: 1px solid var(--border-color);
+}
+
+/* Cor do texto de exemplo (placeholder) no modo escuro */
+[data-theme="dark"] input::placeholder {
+    color: #64748b;
+}
+/*LOGIN*/
+.secao-form {
+    width: 100%;
+    margin-bottom: 24px;
+}
+.secao-form h2 {
+    text-align: left;
+    font-size: 22px;
+    font-weight: 800;
+    margin-bottom: 16px;
+}
+form{
+    width: 100%;
+}
+label{
+    display: block;
+    font-size: 12px;
+    font-weight: 800;
+    color: var(--text-muted);
+    letter-spacing: 0.5px;
+    margin-bottom: 8px;
+}
+button[type=submit] {
+  width: 100%;
+  background-color: var(--primary-blue);
+  color: white;
+  padding: 14px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+button[type=submit]:hover {
+  background-color: var(--primary-blue-hover);
+}
+/*Botao para alterar o tema*/
+.btn-tema{
+    flex-shrink: 0;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid var(--border-color);
+    background-color: var(--input-bg);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+}
+.btn-tema:hover{
+    background-color: var(--border-color);
+}
+.btn-sol{
+    width: 25px;
+    height: 25px;
+    object-fit: contain;
+}
+.footer-login {
+    text-align: center;
+    margin: 0;
+    font-size: 14px;
+    color: var(--text-muted);
+}
+.footer-login a {
+    color: var(--primary-blue);
+    text-decoration: none;
+    font-weight: 700;
+}
+/*TIPO DE CADASTRO*/
+.toggle-group {
+    display: flex;
+    gap: 10px;
+}
+.btn-toggle {
+    flex: 1;
+    padding: 12px;
+    background-color: var(--input-bg);
+    border: none;
+    border-radius: 10px;
+    color: var(--text-muted);
+    font-weight: 700;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+.btn-toggle.active {
+    background-color: var(--primary-blue);
+    color: #ffffff;
+}
+input {
+    width: 100%;
+    padding: 14px 16px;
+    margin-bottom: 18px;
+    border: 1px solid transparent;
+    border-radius: 10px;
+    background-color: var(--input-bg);
+    color: var(--text-color);
+    font-size: 14px;
+    outline: none;
+    box-sizing: border-box;
+    transition: border-color 0.2s, background-color 0.2s;
+}
+input:focus {
+    border-color: var(--primary-blue);
+    background-color: var(--bg-form);
+}
+.card-login {
+    width: 100%;
+    background-color: var(--bg-form);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 32px 28px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+}
+.card-login h2 {
+    font-size: 28px;
+    font-weight: 800;
+    margin: 0 0 6px 0;
+    text-align: center;
+}
+.card-login h3 {
+    font-size: 14px;
+    font-weight: 400;
+    color: var(--text-muted);
+    margin: 0 0 24px 0;
+    text-align: center;
+}
+/*CORPO*/
+.corpo, .corpo-matricula{
+    width: 100%;
+    display: flex;
+    max-width: 1440px;
+    flex-direction: column;
+    margin: 40px auto;
+    padding: 0 40px;
+}
+.corpo-titulo h4{
+    color: var(--primary-blue);
+    font-size: 13px;
+    font-weight: 800;
+}
+.corpo-titulo p{
+    color: var(--text-color);
+    font-size: 28px;
+    font-weight: 800;
+}
+.corpo-titulo h3 {
+    color: var(--text-muted);
+    font-size: 15px;
+    font-weight: 500;
+}
+.box-informacao {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    margin-top: 24px;
+}
+.horarios{
+    display: flex;
+    flex-direction: column;
+    padding: 28px 30px;
+    background-color: var(--bg-form);
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+}
+.aviso{
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: 1fr;
+    background-color: var(--bg-form);
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    overflow: hidden;
+}
+.aviso-item, .aviso-item1{
+    padding: 28px 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 6px;
+    border-right: 1px solid var(--border-color);
+}
+.aviso-item p, .aviso-item1 p{
+    margin: 0;
+    font-size: 36px;
+    font-weight: 500;
+    line-height: 1.1;
+    color: var(--primary-blue);
+}
+.aviso-item h3, .aviso-item1 h3{
+    margin: 0;
+    font-size: 15px;
+    font-weight: 400;
+    color: var(--text-muted);
+}
+.horarios-header {
+    margin-bottom: 14px;
+}
+.horarios-header p {
+    margin: 0 0 4px 0;
+    font-size: 22px;
+    font-weight: 800;
+    color: var(--text-color);
+}
+.horarios-header h3 {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--text-muted);
+}
+.horarios p{
+    min-width: 50px;
+    margin: 0;
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.3;
+    color: var(--primary-blue);
+}
+.horarios h2{
+    color: var(--primary-blue);
+    font-size: 15px;
+    font-weight: 800;
+}
+.disciplinas-header p{
+    color: var(--text-color);
+    font-weight: 800;
+}
+.disciplinas-header h3{
+    color: var(--text-muted);
+    font-size: 15px;
+    font-weight: 500;
+}
+.cod-turma{
+    display: flex;
+
+}
+.cod-turma p {
+    color: var(--primary-blue);
+    background-color: var(--input-bg); 
+    font-size: 15px;
+    font-weight: 500;
+}
+/* GRID DOS CARDS */
+.horario {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px;
+    margin-top: 24px;
+}
+
+/* CARD */
+.horarios-detalhe {
+    background-color: var(--bg-form);
+    border: 1px solid #c7dbf3;
+    border-radius: 16px;
+    padding: 24px 26px;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+[data-theme="dark"] .horarios-detalhe {
+    border-color: var(--border-color);
+}
+
+/* Código + selo */
+.cod-turma {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+}
+.cod-turma h3 {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--text-muted);
+}
+.cod-turma p {
+    margin: 0;
+    padding: 9px 20px;
+    border-radius: 999px;
+    background-color: #e8f0fb;
+    color: var(--primary-blue);
+    font-size: 13px;
+    font-weight: 700;
+}
+[data-theme="dark"] .cod-turma p {
+    background-color: var(--input-bg);
+}
+
+/* Nome da disciplina */
+.horarios-detalhe > p {
+    margin: 0 0 6px 0;
+    font-size: 24px;
+    font-weight: 800;
+    color: var(--text-color);
+}
+
+/* Professor */
+.horarios-detalhe > h3 {
+    margin: 0 0 22px 0;
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--text-muted);
+}
+
+/* Créditos / inscritos */
+.linha-tempo {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+.linha-tempo h3 {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--text-muted);
+}
+
+/* Barra de progresso */
+.barra {
+    height: 6px;
+    border-radius: 999px;
+    background-color: var(--border-color);
+    overflow: hidden;
+    margin-bottom: 14px;
+}
+.barra-preenchida {
+    height: 100%;
+    border-radius: 999px;
+    background-color: var(--primary-blue);
+}
+
+/* Rodapé do card */
+.rodape-horario {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: auto;
+}
+.rodape-horario h3 {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--text-color);
+}
+.rodape-horario p {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--primary-blue);
+    cursor: pointer;
+}
+.confirma{
+    background-color: var(--bg-form);
+    border: 1px solid #c7dbf3;
+    border-radius: 16px;
+    padding: 24px 26px;
+    display: grid;
+    align-items: center;
+    column-gap: 32px;
+    row-gap: 6px;
+    margin-top: 28px;
+    grid-template-columns: 1fr 1fr auto auto;
+    grid-template-areas:
+        "titulo texto cancelar confirmar"
+        "qtd    texto cancelar confirmar";
+}
+.confirma h3{
+    grid-area: titulo;
+    margin: 0;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-muted);
+}
+.confirma h4{
+    grid-area: texto;
+    margin: 0;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.5;
+    color: var(--text-muted);
+}
+.confirma p{
+    grid-area: qtd;
+    margin: 0;
+    font-size: 22px;
+    font-weight: 800;
+    color: var(--text-color);
+}
+.confirma .btn-confirma {
+    width: auto;
+    margin: 0;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    background-color: var(--primary-blue);
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    white-space: nowrap;
+}
+/* HISTORICO */
+.materias-header, .parcelas-header {
+    margin: 36px 0 14px;
+}
+.materias-header p, .parcelas-header p{
+    margin: 0 0 4px 0;
+    font-size: 24px;
+    font-weight: 800;
+    color: var(--text-color);
+}
+.materias-header h3 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 400;
+    color: var(--text-muted);
+}
+/* Card da tabela */
+.materias-corpo, .parcelas-corpo{
+    background-color: var(--bg-form);
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    overflow-x: auto;
+}
+.cabecalho {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;        /* colunas iguais nas duas tabelas */
+}
+.cabecalho th {
+    padding: 18px 26px;
+    text-align: left;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text-muted);
+    border-bottom: 1px solid var(--border-color);
+}
+.cabecalho td {
+    padding: 22px 26px;
+    font-size: 16px;
+    color: var(--text-color);
+    border-bottom: 1px solid var(--border-color);
+}
+/* Selo de situação */
+.status {
+    display: inline-block;
+    padding: 7px 18px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+.status.aprovada, .status.pago{
+    background-color: #e3f6ec;
+    color: #1a7f4b;
+}
+.status.andamento {
+    background-color: #e8f0fb;
+    color: var(--primary-blue);
+}
+.status.aberto {
+    background-color: #fdf1dc;
+    color: #9a5b00;
+}
+.status.vencer{
+    background-color: #eceff5;
+    color: #8a93a6;
+}
+[data-theme="dark"] .status.aprovada {
+    background-color: rgba(26, 127, 75, 0.2);
+    color: #4ade80;
+}
+[data-theme="dark"] .status.andamento {
+    background-color: var(--input-bg);
+}
+/* ===== PÁGINAS DO PROFESSOR ===== */
+
+/* Título + selo à direita */
+.titulo-linha {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+}
+.selo-status {
+    padding: 10px 20px;
+    border-radius: 999px;
+    background-color: #e8f0fb;
+    color: var(--primary-blue);
+    font-size: 13px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+[data-theme="dark"] .selo-status {
+    background-color: var(--input-bg);
+}
+
+/* Último item do aviso (texto escuro e menor) */
+.aviso-prazo p {
+    font-size: 22px;
+    font-weight: 800;
+    color: var(--text-color);
+}
+.aviso-prazo h3 {
+    line-height: 1.6;
+}
+
+/* Cards das turmas: link "Ver alunos" e selo de alerta */
+.rodape-horario a {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--primary-blue);
+    text-decoration: none;
+}
+.rodape-horario a:hover {
+    text-decoration: underline;
+}
+.cod-turma p.alerta {
+    background-color: #fdf1dc;
+    color: #9a5b00;
+}
+
+/* Abas de troca de turma */
+.abas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 20px 0 24px;
+}
+.aba {
+    padding: 14px 22px;
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    background-color: var(--bg-form);
+    color: var(--text-color);
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+}
+.aba:hover {
+    border-color: var(--primary-blue);
+}
+.aba.ativa {
+    background-color: var(--primary-blue);
+    border-color: var(--primary-blue);
+    color: #ffffff;
+}
+
+/* Título da lista + filtros */
+.lista-topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.filtros {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 14px;
+}
+.filtros input {
+    width: 280px;
+    margin: 0;
+}
+.filtros select {
+    padding: 14px 16px;
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    background-color: var(--bg-form);
+    color: var(--text-color);
+    font-size: 14px;
+    outline: none;
+}
+
+/* Rodapé da tabela */
+.tabela-rodape {
+    padding: 18px;
+    text-align: center;
+    font-size: 14px;
+    color: var(--text-muted);
+}
+.tabela-rodape p {
+    margin: 0 0 8px;
+}
+.btn-mais {
+    background: none;
+    border: none;
+    color: var(--primary-blue);
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+}
+.btn-mais:hover {
+    text-decoration: underline;
+}
+
+/* Caixa "Quando esta turma é confirmada?" */
+.info-turma {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin-top: 20px;
+    padding: 20px 24px;
+    border-radius: 12px;
+    background-color: #e8f0fb;
+}
+[data-theme="dark"] .info-turma {
+    background-color: var(--bg-form);
+    border: 1px solid var(--border-color);
+}
+.info-turma h3 {
+    min-width: 260px;
+    margin: 0;
+    font-size: 15px;
+    font-weight: 800;
+    color: var(--text-color);
+}
+.info-turma p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--text-muted);
+}
+/* =========================================================
+   COMPLEMENTO DA SECRETARIA (sobre a base do login.css)
+========================================================= */
+:root {
+    --sec-nav: #04122f;
+    --sec-nav-active: #0a3f86;
+    --sec-bg: #f6f8fc;
+    --sec-card: #ffffff;
+    --sec-line: #c4d8f3;
+    --sec-line-soft: #e1e8f3;
+    --sec-ink: #0a1a3f;
+    --sec-mut: #5b6780;
+    --sec-pri: #0b5fd0;
+    --sec-pill: #e8f0fc;
+    --sec-ok: #0d7a4a;
+    --sec-ok-bg: #e2f5ec;
+    --sec-bad: #b3261e;
+    --sec-bad-bg: #fbe6e4;
+}
+
+:root[data-theme="dark"] {
+    --sec-bg: #0a1228;
+    --sec-card: #101b38;
+    --sec-line: #24407a;
+    --sec-line-soft: #1d2c52;
+    --sec-ink: #e8eefb;
+    --sec-mut: #9aa7c4;
+    --sec-pri: #5aa0ff;
+    --sec-pill: #16284f;
+    --sec-ok: #4fd39a;
+    --sec-ok-bg: #0f2e25;
+    --sec-bad: #ff8b82;
+    --sec-bad-bg: #38161a;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+    background-color: var(--sec-bg);
+    color: var(--sec-ink);
+}
+
+/* Cabeçalho e navegação */
+.titulo-linha {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.selo-status {
+    background-color: var(--sec-pill);
+    color: var(--sec-pri);
+    font-size: 12px;
+    font-weight: 700;
+    padding: 6px 16px;
+    border-radius: 999px;
+    white-space: nowrap;
+}
+
+.selo-status.encerrado {
+    background-color: var(--sec-bad-bg);
+    color: var(--sec-bad);
+}
+
+/* Formulário de Cadastro de Disciplinas */
+.card-cadastro {
+    background-color: var(--sec-card);
+    border: 1px solid var(--sec-line);
+    border-radius: 10px;
+    padding: 22px 24px;
+    margin-top: 14px;
+}
+
+.form-grid-secretaria {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    align-items: end;
+}
+
+.campo-form {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.campo-form.campo-largo {
+    grid-column: span 2;
+}
+
+.campo-form label {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--sec-mut);
+}
+
+.campo-form input,
+.campo-form select,
+.filtros input[type="search"] {
+    width: 100%;
+    padding: 11px 14px;
+    border: 1px solid var(--sec-line-soft);
+    border-radius: 8px;
+    background-color: var(--sec-bg);
+    color: var(--sec-ink);
+    font-family: 'Nunito', sans-serif;
+    font-size: 14px;
+    transition: border-color 0.2s ease;
+}
+
+.campo-form input:focus,
+.campo-form select:focus,
+.filtros input[type="search"]:focus {
+    outline: none;
+    border-color: var(--sec-pri);
+}
+
+.acoes-form-secretaria {
+    grid-column: span 2;
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+}
+
+.btn-primario {
+    background-color: var(--sec-pri);
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    padding: 11px 22px;
+    font-weight: 700;
+    font-size: 14px;
+    cursor: pointer;
+    transition: opacity 0.2s ease;
+}
+
+.btn-primario:hover:not(:disabled) {
+    opacity: 0.92;
+}
+
+.btn-secundario {
+    background-color: transparent;
+    color: var(--sec-mut);
+    border: 1px solid var(--sec-line-soft);
+    border-radius: 8px;
+    padding: 11px 18px;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.btn-primario:disabled,
+.btn-secundario:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* Cabeçalho da lista + filtro */
+.lista-topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-bottom: 16px;
+}
+
+.filtros {
+    min-width: 280px;
+}
+
+/* Status inline nos cards de disciplinas */
+.status-inline {
+    font-size: 12px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.status-inline.ok {
+    color: var(--sec-ok);
+}
+
+.status-inline.bad,
+.texto-alerta {
+    color: var(--sec-bad) !important;
+}
+
+.barra-preenchida.barra-alerta {
+    background-color: var(--sec-bad) !important;
+}
+
+/* Tabela de conferência do encerramento */
+.materias-corpo {
+    background-color: var(--sec-card);
+    border: 1px solid var(--sec-line-soft);
+    border-radius: 10px;
+    overflow-x: auto;
+    margin-top: 14px;
+}
+
+.cabecalho {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 620px;
+}
+
+.cabecalho th {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--sec-mut);
+    text-align: left;
+    padding: 14px 20px;
+    border-bottom: 1px solid var(--sec-line-soft);
+}
+
+.cabecalho td {
+    font-size: 14px;
+    padding: 14px 20px;
+    border-bottom: 1px solid var(--sec-line-soft);
+}
+
+.cabecalho tr:last-child td {
+    border-bottom: none;
+}
+
+.status {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.status.aprovada {
+    background-color: var(--sec-ok-bg);
+    color: var(--sec-ok);
+}
+
+.status.aberto {
+    background-color: var(--sec-bad-bg);
+    color: var(--sec-bad);
+}
+
+/* Caixa informativa de regras (padrão professor-alunos.html) */
+.info-turma {
+    background-color: var(--sec-pill);
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin-top: 20px;
+}
+
+.info-turma h3 {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--sec-ink);
+    margin: 0 0 4px 0;
+}
+
+.info-turma p {
+    font-size: 13px;
+    color: var(--sec-mut);
+    margin: 0;
+}
+
+/* Dock inferior de encerramento (padrão .confirma do matricula.html) */
+.confirma-secretaria {
+    background-color: var(--sec-nav);
+    color: #ffffff;
+    border-radius: 10px;
+    padding: 22px 26px;
+    margin-top: 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.confirma-secretaria h3 {
+    font-size: 11px;
+    letter-spacing: 0.04em;
+    opacity: 0.8;
+    margin: 0 0 4px 0;
+}
+
+.confirma-secretaria p {
+    font-size: 20px;
+    font-weight: 700;
+    margin: 0 0 4px 0;
+}
+
+.confirma-secretaria h4 {
+    font-size: 13px;
+    font-weight: 400;
+    opacity: 0.85;
+    margin: 0;
+}
+
+.confirma-botoes {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.btn-encerrar-sec {
+    background-color: var(--sec-pri);
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    padding: 13px 24px;
+    font-weight: 700;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.btn-cancelar-sec {
+    background-color: transparent;
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 8px;
+    padding: 13px 20px;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+/*RODAPE*/
+.rodape{
+    width: 100%;
+    background-color: var(--bg-form);
+    border-top: 1px solid var(--border-color);
+    padding: 20px 0;
+    margin-top: auto;
+}
+.container-rodape {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.rodape-inferior p {
+    margin: 0;
+    color: var(--text-muted);
+    font-size: 14px;
+    text-align: center;
+}

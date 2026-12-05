@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <title>LAB3</title>
+        <style>
+            @import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+        </style>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+        <link rel="stylesheet" href="login.css">
+        <link rel="icon" href="data:,">
+    </head>
+    <body>
+        <div class="topo">
+            <header>
+                <div class="menu">
+                    <nav>
+                        <div class="logo">
+                            <h2>UNIVERSIDADE</h2>
+                        </div>
+                        <ul class="ul">
+                            <li><a href="professor.html">Minhas Turmas</a></li>
+                            <li><a href="professor-alunos.html" class="ativa">Lista de Alunos</a></li>
+                        </ul>
+                        <div class="perfil">
+                            <button type="button" class="btn-tema" id="btn-tema" title="Mudar tema">
+                                <img src="Son.png" class="btn-sol" alt="Mudar tema"/>
+                            </button>
+                            <div class="texto-usuario">
+                                <h3><strong id="usuario-nome">Carregando...</strong></h3>
+                                <h4 id="usuario-ra">Professor</h4>
+                            </div>
+                        </div>
+                    </nav>
+                </div>
+            </header>
+        </div>
+
+        <div class="corpo-matricula">
+            <div class="titulo-linha">
+                <div class="corpo-titulo">
+                    <h4 id="cab-codigo">DOCÊNCIA / 2027.1</h4>
+                    <p id="cab-disciplina">Carregando disciplina...</p>
+                    <h3 id="cab-detalhe">---</h3>
+                </div>
+                <span class="selo-status" id="selo-turma">Inscrições abertas</span>
+            </div>
+
+            <!-- Abas de troca de turma preenchidas dinamicamente -->
+            <div class="abas" id="abas-turmas"></div>
+
+            <div class="aviso">
+                <div class="aviso-item">
+                    <p id="stat-inscritos">0 / 60</p>
+                    <h3>Alunos inscritos</h3>
+                </div>
+                <div class="aviso-item">
+                    <p id="stat-vagas">60</p>
+                    <h3>Vagas disponíveis</h3>
+                </div>
+                <div class="aviso-item">
+                    <p id="stat-situacao">—</p>
+                    <h3>Situação se o período acabasse hoje</h3>
+                </div>
+                <div class="aviso-item aviso-prazo">
+                    <p id="stat-prazo">04 dez de 2026</p>
+                    <h3>Fim do período de matrículas</h3>
+                </div>
+            </div>
+
+            <div class="lista-alunos">
+                <div class="lista-topo">
+                    <div class="materias-header">
+                        <p>Alunos inscritos</p>
+                        <h3>Lista atualizada em tempo real a partir do Supabase.</h3>
+                    </div>
+                    <div class="filtros">
+                        <input type="search" id="busca-aluno" placeholder="Buscar por nome, RA ou e-mail">
+                        <select id="filtro-tipo">
+                            <option value="">Todos os tipos</option>
+                            <option value="obrigatoria">1ª opção - Obrigatória</option>
+                            <option value="optativa">Optativa</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="materias-corpo">
+                    <table class="cabecalho">
+                        <thead>
+                            <tr>
+                                <th>RA</th>
+                                <th>Aluno</th>
+                                <th>E-mail</th>
+                                <th>Tipo</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tbody-alunos"></tbody>
+                    </table>
+                    <div class="tabela-rodape">
+                        <p id="contagem-tabela">Carregando alunos...</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="info-turma">
+                <h3>Quando esta turma é confirmada?</h3>
+                <p>Ao fim do período, turmas com 3 a 60 alunos serão ativadas.<br>
+                    Turmas com menos de 3 alunos serão canceladas.
+                </p>
+            </div>
+        </div>
+
+        <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+        <script src="app.js"></script>
+        <script src="professor-alunos.js"></script>
+    </body>
+</html>

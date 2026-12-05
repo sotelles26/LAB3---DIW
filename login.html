@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <title>LAB3</title>
+        <style>
+            @import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+        </style>
+        <link rel="stylesheet" href="login.css">
+    </head>
+    <body>
+        <div class="background">
+            <header>
+                <!--CABEÇALHO-->
+                <div class="topo">
+                    <div class="menu">
+                        <nav>
+                            <div class="logo">
+                                <h2>UNIVERSIDADE</h2>
+                            </div>
+                            <button type="button" class="btn-tema" id="btn-tema">
+                                <img src="Son.png" class="btn-sol" alt="Mudar tema"/>
+                            </button>
+                        </nav>
+                    </div>
+                </div>
+            </header>
+        </div>
+        <!--PAGINA DE LOGIN-->
+        <div class="login">
+            <div class="login-header">
+                <p class="titulo">Seu próximo semestre começa aqui.</p>
+                <p>Sua vida acadêmica em um só lugar.</p>
+            </div>
+            <div class="card-login">
+                <h2>Bem-vindo</h2>
+                <h3>Entre com suas credenciais institucionais.</h3>
+                <div class="secao-form">
+                    <label class="section-label">TIPO DE CADASTRO</label>
+                    <div class="toggle-group">
+                        <button type="button" class="btn-toggle active">Aluno</button>
+                        <button type="button" class="btn-toggle">Professor</button>
+                        <button type="button" class="btn-toggle">Secretaria</button>
+                    </div>
+                </div>
+                <!-- DADOS PRINCIPAIS -->   
+                <form id="form-login">
+                    <label for="email">Matricula ou e-mail institucional</label>
+                    <input type="email" id="email" name="email" placeholder="Digite sua matricula ou e-mail institucional" required>
+                    <label for="password">Senha:</label>
+                    <input type="password" id="password" name="password" placeholder="********" required>
+                    <button type="submit" class="btn-login">Entrar no portal</button>
+                    <p class="footer-login">Precisa de ajuda? Fale com a secretaria</p>
+                </form>
+            </div>
+        </div>
+        <!-- RODAPÉ -->
+        <footer class="rodape">
+            <div class="container-rodape">
+                <div class="rodape-inferior">
+                    <p><small>&copy; UNIVERSIDADE - 2026 | Privacidade e Segurança</small></p>
+                </div>
+            </div>
+        </footer>
+        <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+        <script src="app.js"></script>
+        <script src="login.js"></script>
+    </body>
+</html>

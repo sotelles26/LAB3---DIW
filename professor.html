@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <title>LAB3</title>
+        <style>
+            @import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+        </style>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+        <link rel="stylesheet" href="login.css">
+        <link rel="icon" href="data:,">
+    </head>
+    <body>
+        <div class="topo">
+            <header>
+                <div class="menu">
+                    <nav>
+                        <div class="logo">
+                            <h2>UNIVERSIDADE</h2>
+                        </div>
+                        <ul class="ul">
+                            <li><a href="professor.html" class="ativa">Minhas Turmas</a></li>
+                            <li><a href="professor-alunos.html">Lista de Alunos</a></li>
+                        </ul>
+                        <div class="perfil">
+                            <button type="button" class="btn-tema" id="btn-tema" title="Mudar tema">
+                                <img src="Son.png" class="btn-sol" alt="Mudar tema"/>
+                            </button>
+                            <div class="texto-usuario">
+                                <h3><strong id="usuario-nome">Carregando...</strong></h3>
+                                <h4 id="usuario-ra">Professor</h4>
+                            </div>
+                        </div>
+                    </nav>
+                </div>
+            </header>
+        </div>
+
+        <div class="corpo-matricula">
+            <div class="titulo-linha">
+                <div class="corpo-titulo">
+                    <h4 id="titulo-docencia">DOCÊNCIA / 2027.1</h4>
+                    <p>Minhas turmas</p>
+                    <h3 id="subtitulo-docencia">Acompanhe suas disciplinas ofertadas e o total de inscritos.</h3>
+                </div>
+                <span class="selo-status" id="selo-docencia">Inscrições abertas</span>
+            </div>
+
+            <div class="aviso">
+                <div class="aviso-item">
+                    <p id="cnt-turmas">0</p>
+                    <h3>Turmas ofertadas</h3>
+                </div>
+                <div class="aviso-item">
+                    <p id="cnt-alunos">0</p>
+                    <h3>Alunos inscritos</h3>
+                </div>
+                <div class="aviso-item">
+                    <p id="cnt-risco">0 / 0</p>
+                    <h3>Turmas aptas - em risco</h3>
+                </div>
+                <div class="aviso-item aviso-prazo">
+                    <p id="prazo-docencia">16 nov a 04 dez de 2026</p>
+                    <h3>Turmas são confirmadas ao fim do período.</h3>
+                </div>
+            </div>
+
+            <div class="materias-header">
+                <p>Turmas do semestre</p>
+                <h3>Selecione uma turma para ver os alunos inscritos.</h3>
+            </div>
+
+            <div class="horario" id="lista-turmas"></div>
+        </div>
+
+        <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+        <script src="app.js"></script>
+        <script src="professor.js"></script>
+    </body>
+</html>
