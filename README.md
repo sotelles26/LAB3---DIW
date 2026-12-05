@@ -122,12 +122,7 @@ O sistema adota uma arquitetura **Client-Server Serverless (BaaS)** dividida em 
 
 | Diagrama de Casos de Uso | Diagrama de Classes |
 | :---: | :---: |
-| <img src="./docs/diagrama-casos-de-uso.png" alt="Diagrama de Casos de Uso" width="320px"> | <img src="./docs/diagrama-classes.png" alt="Diagrama de Classes" width="320px"> |
-| **Modelo Entidade-Relacionamento (DER)** | **Fluxo de Encerramento e Cobrança** |
-| <img src="./docs/modelo-der.png" alt="Modelo Relacional PostgreSQL" width="320px"> | <img src="./docs/fluxo-encerramento.png" alt="Fluxo de Encerramento" width="320px"> |
-
-> [!TIP]
-> Adicione as imagens exportadas dos seus diagramas UML na pasta `/docs` com os nomes acima para que sejam exibidas automaticamente nesta tabela.
+| <img src="imagem5.png" alt="Diagrama de Casos de Uso" width="320px"> | <img src="imagem6.png" alt="Diagrama de Classes" width="320px"> |
 
 ---
 
@@ -157,7 +152,7 @@ O sistema adota uma arquitetura **Client-Server Serverless (BaaS)** dividida em 
 
 1. **Clone o repositório:**
    ```bash
-   git clone [https://github.com/seu-usuario/sistema-matriculas-lab03.git](https://github.com/seu-usuario/sistema-matriculas-lab03.git)
+   git clone (https://github.com/sotelles26/LAB3---DIW))
    cd sistema-matriculas-lab03
    ```
 
@@ -225,7 +220,6 @@ Como o front-end é composto inteiramente por arquivos estáticos (HTML, CSS e J
 ├── secretaria.js               # 🏛️ Cadastro de disciplinas, gestão de perfis e encerramento via RPC
 ├── secretaria.css              # 🎨 Estilos específicos do painel da Secretaria Acadêmica
 ├── Son.png                     # 🖼️ Ícone de alternância de tema
-└── /docs                       # 📂 Diagramas UML (Casos de Uso, Classes, DER) e scripts SQL
 ```
 
 ---
