@@ -234,9 +234,9 @@ Como o front-end é composto inteiramente por arquivos estáticos (HTML, CSS e J
 
 | Tela de Login | Matrícula do Aluno |
 | :---: | :---: |
-| <img src="./docs/print-login.png" alt="Tela de Login" width="380px"> | <img src="./docs/print-matricula.png" alt="Tela de Matrícula" width="380px"> |
+| <img src="imagem1.png" alt="Tela de Login" width="380px"> | <img src="imagem2.png" alt="Tela de Matrícula" width="380px"> |
 | **Painel do Professor (Lista de Alunos)** | **Painel da Secretaria Acadêmica** |
-| <img src="./docs/print-professor.png" alt="Painel do Professor" width="380px"> | <img src="./docs/print-secretaria.png" alt="Painel da Secretaria" width="380px"> |
+| <img src="imagem3.png" alt="Painel do Professor" width="380px"> | <img src="imagem4.png" alt="Painel da Secretaria" width="380px"> |
 
 ---
 
